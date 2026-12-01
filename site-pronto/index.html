@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Douglas Lemos — Biomédico Esteta em Copacabana | Harmonização Facial</title>
+<meta name="description" content="Biomédico esteta, PhD pela UFRJ. Harmonização facial com olhar científico e naturalidade, em Copacabana. Atendimento com hora marcada — agende sua avaliação.">
+<meta name="theme-color" content="#252525">
+<link rel="canonical" href="https://SEU-DOMINIO.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23252525'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' letter-spacing='1' fill='%23C8B49A' text-anchor='middle'%3EDL%3C/text%3E%3C/svg%3E">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Dr. Douglas Lemos — Biomédico Esteta em Copacabana">
+<meta property="og:description" content="Harmonização facial com olhar científico e naturalidade. Cada rosto tem seu protocolo ideal.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta property="og:url" content="https://SEU-DOMINIO.vercel.app/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Dr. Douglas Lemos — Biomédico Esteta",
+  "description": "Harmonização facial com olhar científico e naturalidade, em Copacabana, Rio de Janeiro. Atendimento individualizado com hora marcada.",
+  "image": "assets/og-image.jpg",
+  "url": "https://SEU-DOMINIO.vercel.app/",
+  "telephone": "+5521984330354",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Nossa Senhora de Copacabana",
+    "addressLocality": "Copacabana",
+    "addressRegion": "RJ",
+    "postalCode": "22020-001",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Zona Sul, Rio de Janeiro",
+  "sameAs": ["https://instagram.com/drdouglaslemos"],
+  "founder": {
+    "@type": "Person",
+    "name": "Douglas Lemos",
+    "jobTitle": "Biomédico Esteta",
+    "alumniOf": "Universidade Federal do Rio de Janeiro (UFRJ)"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --char:#252525; --char-2:#1d1d1d; --char-soft:#2e2e2e;
+    --off:#F3F3F3; --champ:#C8B49A; --champ-soft:rgba(200,180,154,.45);
+    --bronze:#8c7650; --muted:#7f8084; --line:#d7d8da;
+    --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+    --sans:'DM Sans',system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);font-weight:300;background:var(--char);color:var(--off);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+  .sec{padding:clamp(68px,11vw,128px) 0}
+  .sec--light{background:var(--off);color:var(--char)}
+  .sec--foot{background:var(--char-2);padding:54px 0 40px}
+
+  .kicker{font-family:var(--sans);font-weight:400;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--champ)}
+  .sec--light .kicker{color:var(--bronze)}
+  .display{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:.005em}
+  h1.display{font-size:clamp(42px,7.4vw,78px)}
+  h2.display{font-size:clamp(30px,5vw,54px)}
+  .lead{font-size:clamp(16px,1.9vw,19px);line-height:1.7;color:rgba(243,243,243,.78);max-width:48ch}
+  .sec--light .lead{color:rgba(37,37,37,.74)}
+  .rule{width:52px;height:1px;background:var(--champ);border:0}
+  .sec--light .rule{background:#bca98a}
+
+  .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:400;font-size:15px;letter-spacing:.02em;padding:15px 27px;border-radius:2px;text-decoration:none;cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease}
+  .btn svg{width:18px;height:18px;fill:currentColor}
+  .btn--primary{background:var(--champ);color:#241d12}
+  .btn--primary:hover{background:#d4c2ab;transform:translateY(-2px)}
+  .sec--light .btn--primary{background:var(--char);color:var(--champ)}
+  .sec--light .btn--primary:hover{background:#3a3a3a}
+  .btn--ghost{border:1px solid var(--champ-soft);color:var(--champ);background:transparent}
+  .btn--ghost:hover{background:rgba(200,180,154,.09);transform:translateY(-2px)}
+
+  /* nav */
+  .nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 26px;transition:background .35s ease,padding .35s ease,border-color .35s ease;border-bottom:1px solid transparent}
+  .nav.scrolled{background:rgba(37,37,37,.93);backdrop-filter:blur(10px);border-bottom-color:rgba(255,255,255,.06);padding:12px 26px}
+  .nav .mono{font-family:var(--serif);font-size:23px;letter-spacing:.16em;color:var(--champ);text-decoration:none}
+  .nav .agendar{font-size:13px;letter-spacing:.06em;text-decoration:none;color:var(--off);border:1px solid var(--champ-soft);padding:9px 18px;border-radius:2px;transition:background .25s ease}
+  .nav .agendar:hover{background:rgba(200,180,154,.12)}
+
+  /* hero */
+  .hero{min-height:100svh;display:flex;align-items:center;padding-top:96px;padding-bottom:48px}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,6vw,64px);align-items:center;width:100%}
+  .hero .kicker{display:block;margin-bottom:22px}
+  .hero h1{margin-bottom:24px}
+  .hero h1 em{font-style:italic;color:var(--champ)}
+  .hero .lead{margin-bottom:34px}
+  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+  .portrait{position:relative;aspect-ratio:3/4;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px var(--champ-soft)}
+  .scrollcue{margin-top:56px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+  .scrollcue .ln{width:46px;height:1px;background:var(--muted)}
+
+  /* placeholder fallback */
+  .ph{position:relative;background:var(--char-soft);display:flex;align-items:center;justify-content:center;min-height:120px}
+  .ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ph .lbl-ph{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+  /* sobre + video */
+  .sobre-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(36px,6vw,72px);align-items:center}
+  .sobre h2{margin:18px 0 26px}
+  .sobre p+p{margin-top:18px}
+  .video-col{display:flex;flex-direction:column;align-items:center;gap:14px}
+  .video{position:relative;width:100%;max-width:300px;aspect-ratio:9/16;border-radius:3px;overflow:hidden;background:#111;box-shadow:0 0 0 1px rgba(37,37,37,.12)}
+  .video video{width:100%;height:100%;object-fit:cover}
+  .video .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(20,20,20,.18);border:0;cursor:pointer;transition:background .25s ease}
+  .video .play:hover{background:rgba(20,20,20,.28)}
+  .video .play .disc{width:62px;height:62px;border-radius:50%;background:rgba(243,243,243,.92);display:flex;align-items:center;justify-content:center}
+  .video .play .disc svg{width:22px;height:22px;fill:var(--char);margin-left:3px}
+  .video .vph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+  .video-cap{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+  /* metodo — cards */
+  .metodo h2{margin:20px 0 26px;max-width:16ch}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:50px}
+  .card-step{position:relative;background:var(--char-soft);border-radius:6px;padding:32px 28px;overflow:hidden}
+  .card-step::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--champ)}
+  .card-step .ix{font-family:var(--sans);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--champ)}
+  .card-step h3{font-family:var(--serif);font-weight:400;font-size:28px;margin:12px 0 12px;color:var(--off)}
+  .card-step p{font-size:14.5px;line-height:1.6;color:rgba(243,243,243,.64)}
+
+  /* protocolos */
+  .proto .head{max-width:60ch;margin-bottom:46px}
+  .proto h2{margin:18px 0 18px}
+  .grid-cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .case{position:relative;aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:var(--char-soft)}
+  .case .lbl-ph{position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);text-align:center;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .case-item{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .4s ease}
+  .case-item.is-active{opacity:1;pointer-events:auto}
+  .case .ba-after,.case .ba-before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s ease}
+  .case .ba-before{opacity:0}
+  .case.show-antes .case-item.is-active .ba-before{opacity:1}
+  .case.show-antes .case-item.is-active .ba-after{opacity:0}
+  .ba-toggle{position:absolute;top:10px;right:10px;z-index:4;display:flex;gap:2px;background:rgba(18,18,18,.55);backdrop-filter:blur(5px);border-radius:40px;padding:3px}
+  .ba-toggle button{font-family:var(--sans);font-size:11px;letter-spacing:.03em;color:rgba(243,243,243,.75);background:transparent;border:0;padding:6px 13px;border-radius:40px;cursor:pointer;transition:background .2s ease,color .2s ease}
+  .ba-toggle button.on{background:var(--champ);color:#241d12}
+  .case.no-antes .ba-toggle{display:none}
+  .case-nav{position:absolute;top:10px;left:10px;z-index:4;display:flex;align-items:center;gap:4px;background:rgba(18,18,18,.55);backdrop-filter:blur(5px);border-radius:40px;padding:4px 5px}
+  .case-nav button{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border:0;background:transparent;color:rgba(243,243,243,.85);cursor:pointer;border-radius:50%;transition:background .2s ease}
+  .case-nav button:hover{background:rgba(255,255,255,.14)}
+  .case-nav svg{width:13px;height:13px;fill:currentColor}
+  .case-nav .count{font-family:var(--sans);font-size:11px;letter-spacing:.06em;color:rgba(243,243,243,.82);min-width:30px;text-align:center}
+  .case[data-cases="1"] .case-nav{display:none}
+  .grid-cases{row-gap:40px}
+  .case{aspect-ratio:auto;overflow:visible;background:none;border-radius:0}
+  .case-media{position:relative;aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:var(--char-soft)}
+  .case .lbl-ph{z-index:0}
+  .case-item{z-index:1}
+  .case .meta{position:absolute;inset:auto 0 0 0;padding:20px;z-index:2;background:linear-gradient(to top,rgba(0,0,0,.74),rgba(0,0,0,.18) 72%,transparent)}
+  .case .meta .l{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--champ)}
+  .case .meta .n{font-family:var(--serif);font-size:23px;line-height:1.15;margin-top:3px;color:#fff}
+  .case .meta .d{font-size:13px;color:rgba(255,255,255,.72);margin-top:4px}
+  .case .meta{position:static;z-index:auto;background:none;padding:16px 2px 0;display:grid;grid-template-columns:1fr auto;column-gap:14px;align-items:start}
+  .case .meta>div:not(.case-nav){grid-column:1}
+  .case .meta .l{color:var(--bronze)}
+  .case .meta .n{color:var(--char)}
+  .case .meta .d{color:rgba(37,37,37,.62)}
+  .case-nav{position:static;grid-column:2;grid-row:1 / span 3;align-self:center;background:transparent;backdrop-filter:none;border:1px solid rgba(37,37,37,.16);padding:3px 4px}
+  .case-nav button{color:var(--char)}
+  .case-nav button:hover{background:rgba(37,37,37,.07)}
+  .case-nav .count{color:rgba(37,37,37,.7)}
+  .compliance{margin-top:26px;font-size:12.5px;line-height:1.6;color:var(--muted);max-width:64ch}
+  .sec--light .compliance{color:#5f6064}
+
+  /* depoimentos */
+  .depo .head{max-width:58ch}
+  .depo h2{margin:18px 0 18px}
+  .depo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:16px;margin-top:44px}
+  .depo-card{background:var(--char-soft);border-radius:6px;padding:28px 26px;display:flex;flex-direction:column}
+  .depo-card .qt{font-family:var(--serif);font-size:46px;line-height:.6;color:var(--champ);height:26px}
+  .depo-card p{font-size:15px;line-height:1.66;color:rgba(243,243,243,.84);margin:10px 0 18px}
+  .depo-card .who{font-size:12.5px;letter-spacing:.05em;color:var(--muted);margin-top:auto}
+  .depo-foot{margin-top:30px;font-size:12.5px;color:var(--muted)}
+  .depo-foot a{color:var(--champ);text-decoration:none;border-bottom:1px solid var(--champ-soft)}
+
+  /* manifesto */
+  .manifesto{text-align:center}
+  .manifesto .q{font-family:var(--serif);font-size:clamp(30px,5.6vw,58px);line-height:1.12;max-width:17ch;margin:0 auto}
+  .manifesto .sub{margin-top:24px;font-size:clamp(15px,1.8vw,18px);color:rgba(37,37,37,.6)}
+  .manifesto .rule{margin:34px auto 0}
+
+  /* localizacao */
+  .loc-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,56px);align-items:center}
+  .loc h2{margin:18px 0 22px}
+  .map{width:100%;height:360px;border:0;border-radius:3px;filter:grayscale(.25) contrast(.96) brightness(.96)}
+
+  /* cta final */
+  .cta-final{text-align:center}
+  .cta-final .rule{margin:0 auto 30px}
+  .cta-final h2{margin-bottom:18px}
+  .cta-final .lead{margin:0 auto 34px;text-align:center}
+
+  /* footer */
+  .foot-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;flex-wrap:wrap}
+  .foot .mono{font-family:var(--serif);font-size:26px;letter-spacing:.16em;color:var(--champ)}
+  .foot .name{font-family:var(--serif);font-size:19px;margin-top:8px}
+  .foot .role{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+  .foot .links{display:flex;gap:14px}
+  .foot .links a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid rgba(255,255,255,.12);border-radius:50%;transition:border-color .25s ease,background .25s ease}
+  .foot .links a:hover{border-color:var(--champ-soft);background:rgba(200,180,154,.08)}
+  .foot .links svg{width:19px;height:19px;fill:var(--off)}
+  .foot .base{margin-top:38px;padding-top:22px;border-top:1px solid rgba(255,255,255,.07);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  /* floating whatsapp */
+  .fab{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:9px;background:var(--char);border:1px solid var(--champ-soft);color:var(--champ);padding:12px 17px;border-radius:40px;text-decoration:none;font-size:14px;letter-spacing:.02em;box-shadow:0 8px 28px rgba(0,0,0,.4);transition:background .25s ease,transform .25s ease}
+  .fab:hover{background:var(--char-soft);transform:translateY(-2px)}
+  .fab svg{width:19px;height:19px;fill:currentColor}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:38px}
+    .hero{padding-top:104px}
+    .portrait{width:100%;max-width:250px;margin:0 auto;order:-1}
+    .sobre-grid{grid-template-columns:1fr;gap:40px}
+    .loc-grid{grid-template-columns:1fr;gap:32px}
+    .steps{grid-template-columns:1fr;gap:16px;margin-top:42px}
+    .grid-cases{grid-template-columns:repeat(2,1fr)}
+    .case .meta .n{font-size:20px}
+    .map{height:300px}
+  }
+  @media (max-width:520px){
+    .grid-cases{grid-template-columns:1fr}
+  }
+  @media (max-width:430px){
+    .fab span{display:none}
+    .fab{padding:13px;border-radius:50%}
+    .nav .mono{font-size:21px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .case .ba-after,.case .ba-before{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#topo" class="mono">DL</a>
+  <a class="agendar" href="https://wa.me/5521984330354?text=Ol%C3%A1%2C%20Dr.%20Douglas!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar</a>
+</header>
+
+<main id="topo">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="kicker">Biomédico Esteta · PhD UFRJ</span>
+        <h1 class="display">Cada rosto tem seu <em>protocolo ideal</em>.</h1>
+        <p class="lead">Sem padrão. Com ciência e naturalidade. Harmonização facial em Copacabana, conduzida com olhar clínico e respeito por quem você é.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://wa.me/5521984330354?text=Ol%C3%A1%2C%20Dr.%20Douglas!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm-3.2 6.16c.16 0 .32 0 .46.01.14.01.34-.06.54.41.2.48.68 1.66.74 1.78.06.12.1.26.02.42-.08.16-.12.26-.24.4-.12.14-.25.31-.36.42-.12.12-.25.25-.11.49.14.24.62 1.02 1.33 1.66.92.82 1.69 1.07 1.93 1.19.24.12.38.1.52-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.39.66 1.63.78.24.12.39.18.45.27.06.1.06.56-.14 1.1-.19.54-1.11 1.03-1.56 1.1-.4.06-.91.09-1.46-.09-.34-.1-.77-.23-1.32-.44-2.35-.92-3.84-3.32-3.95-3.47-.11-.16-.93-1.24-.93-2.36 0-1.12.59-1.68.8-1.9.21-.22.46-.28.6-.28z"/></svg>
+            Agende sua avaliação
+          </a>
+          <a class="btn btn--ghost" href="#protocolos">Ver meu trabalho</a>
+        </div>
+        <div class="scrollcue"><span class="ln"></span>role para conhecer</div>
+      </div>
+      <figure class="portrait ph">
+        <img src="assets/retrato.jpg" alt="Dr. Douglas Lemos, biomédico esteta" onerror="this.style.display='none'">
+        <span class="lbl-ph">retrato</span>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SOBRE + VIDEO -->
+  <section class="sec sec--light sobre">
+    <div class="wrap sobre-grid">
+      <div class="reveal">
+        <span class="kicker">Quem é o Dr. Douglas</span>
+        <h2 class="display">Um olhar científico sobre a estética.</h2>
+        <p class="lead">Entrei na biomedicina em 2012 para estudar o envelhecimento humano. Foram quase dez anos dentro da pesquisa científica — dois artigos publicados e um doutorado pela UFRJ — antes de levar esse rigor para a estética avançada.</p>
+        <p class="lead">Por isso não trabalho com padrão. Estudo cada rosto, a anatomia e a expressão, e construo um protocolo feito para uma pessoa só: você.</p>
+      </div>
+      <div class="video-col reveal">
+        <div class="video">
+          <video id="apresentacao" poster="assets/apresentacao-poster.jpg" preload="none" playsinline onerror="this.parentElement.querySelector('.vph').style.display='flex';this.parentElement.querySelector('.play').style.display='none'">
+            <source src="assets/apresentacao.mp4" type="video/mp4" onerror="this.closest('.video').querySelector('.play').style.display='none'">
+          </video>
+          <button class="play" id="playBtn" aria-label="Reproduzir vídeo de apresentação">
+            <span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+          <span class="vph" style="display:none">vídeo de apresentação</span>
+        </div>
+        <span class="video-cap">Apresentação · 32 s</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- METODO -->
+  <section class="sec metodo">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="kicker">Método</span>
+        <h2 class="display">Antes de tocar no seu rosto, eu preciso entendê-lo.</h2>
+        <p class="lead">O procedimento é a resposta. Eu prefiro começar pela pergunta certa — e só indico o que realmente faz sentido para o seu caso.</p>
+      </div>
+      <div class="steps reveal">
+        <article class="card-step">
+          <div class="ix">01</div>
+          <h3>Entender</h3>
+          <p>Estudo a estrutura inteira do rosto, a anatomia e a expressão — não apenas o incômodo que aparece.</p>
+        </article>
+        <article class="card-step">
+          <div class="ix">02</div>
+          <h3>Planejar</h3>
+          <p>Defino o quê, com o quê e em qual ordem. Um protocolo construído para você, e para mais ninguém.</p>
+        </article>
+        <article class="card-step">
+          <div class="ix">03</div>
+          <h3>Executar</h3>
+          <p>Conduzo com técnica e segurança, sempre com o compromisso de que o resultado respeite a sua naturalidade.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROTOCOLOS -->
+  <section class="sec sec--light proto" id="protocolos">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker">Protocolos</span>
+        <h2 class="display">O que eu faço.</h2>
+        <p class="lead">Trabalho protocolar com toxina botulínica, preenchimento facial e bioestimuladores de colágeno — sempre individualizados. Onde há antes e depois, toque em “Antes”.</p>
+      </div>
+      <div class="grid-cases reveal">
+
+        <figure class="case" data-cases="2">
+          <div class="case-media">
+            <div class="case-item is-active">
+              <img class="ba-after" src="assets/caso-t3-1-depois.jpg" alt="Protocolo T3, caso 1 — depois" loading="lazy" onerror="this.style.display='none'">
+              <img class="ba-before" src="assets/caso-t3-1-antes.jpg" alt="Protocolo T3, caso 1 — antes" loading="lazy" onerror="this.closest('.case').classList.add('no-antes')">
+            </div>
+            <div class="case-item">
+              <img class="ba-after" src="assets/caso-t3-2-depois.jpg" alt="Protocolo T3, caso 2 — depois" loading="lazy" onerror="this.style.display='none'">
+              <img class="ba-before" src="assets/caso-t3-2-antes.jpg" alt="Protocolo T3, caso 2 — antes" loading="lazy">
+            </div>
+            <span class="lbl-ph">foto · caso</span>
+            <div class="ba-toggle"><button data-ba="antes">Antes</button><button data-ba="depois" class="on">Depois</button></div>
+          </div>
+          <figcaption class="meta"><div class="l">Protocolo T3</div><div class="n">Terço médio</div><div class="d">Malar, olheira e sulco nasogeniano.</div><div class="case-nav"><button class="prev" aria-label="Caso anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button><span class="count">1 / 2</span><button class="next" aria-label="Próximo caso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 7.4 10 6l6 6-6 6-1.4-1.4L13.2 12z"/></svg></button></div></figcaption>
+        </figure>
+
+        <figure class="case" data-cases="1">
+          <div class="case-media">
+            <div class="case-item is-active">
+              <img class="ba-after" src="assets/caso-perfiloplastia-depois.jpg" alt="Perfiloplastia — depois" loading="lazy" onerror="this.style.display='none'">
+              <img class="ba-before" src="assets/caso-perfiloplastia-antes.jpg" alt="Perfiloplastia — antes" loading="lazy" onerror="this.closest('.case').classList.add('no-antes')">
+            </div>
+            <span class="lbl-ph">foto · caso</span>
+            <div class="ba-toggle"><button data-ba="antes">Antes</button><button data-ba="depois" class="on">Depois</button></div>
+          </div>
+          <figcaption class="meta"><div class="l">Perfil</div><div class="n">Perfiloplastia</div><div class="d">Nariz, lábios e mento em harmonia.</div></figcaption>
+        </figure>
+
+        <figure class="case" data-cases="2">
+          <div class="case-media">
+            <div class="case-item is-active is-composite">
+              <img class="ba-after" src="assets/caso-terco-inferior-1.jpg" alt="Terço inferior, caso 1 — antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <div class="case-item is-composite">
+              <img class="ba-after" src="assets/caso-terco-inferior-2.jpg" alt="Terço inferior, caso 2 — antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <span class="lbl-ph">foto · caso</span>
+          </div>
+          <figcaption class="meta"><div class="l">Contorno</div><div class="n">Terço inferior</div><div class="d">Definição de mandíbula e mento.</div><div class="case-nav"><button class="prev" aria-label="Caso anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button><span class="count">1 / 2</span><button class="next" aria-label="Próximo caso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 7.4 10 6l6 6-6 6-1.4-1.4L13.2 12z"/></svg></button></div></figcaption>
+        </figure>
+
+        <figure class="case" data-cases="2">
+          <div class="case-media">
+            <div class="case-item is-active">
+              <img class="ba-after" src="assets/caso-labios-1-depois.jpg" alt="Preenchimento labial, caso 1 — depois" loading="lazy" onerror="this.style.display='none'">
+              <img class="ba-before" src="assets/caso-labios-1-antes.jpg" alt="Preenchimento labial, caso 1 — antes" loading="lazy" onerror="this.closest('.case').classList.add('no-antes')">
+            </div>
+            <div class="case-item is-composite">
+              <img class="ba-after" src="assets/caso-labios-2.jpg" alt="Preenchimento labial, caso 2 — antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <span class="lbl-ph">foto · caso</span>
+            <div class="ba-toggle"><button data-ba="antes">Antes</button><button data-ba="depois" class="on">Depois</button></div>
+          </div>
+          <figcaption class="meta"><div class="l">Lábios</div><div class="n">Preenchimento labial</div><div class="d">Contorno e volume com aspecto natural.</div><div class="case-nav"><button class="prev" aria-label="Caso anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button><span class="count">1 / 2</span><button class="next" aria-label="Próximo caso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 7.4 10 6l6 6-6 6-1.4-1.4L13.2 12z"/></svg></button></div></figcaption>
+        </figure>
+
+        <figure class="case" data-cases="6">
+          <div class="case-media">
+            <div class="case-item is-active is-composite" data-label="Caso 1 · Testa">
+              <img class="ba-after" src="assets/caso-toxina-1-foto-1.jpg" alt="Toxina botulínica, caso 1 — testa, antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <div class="case-item is-composite" data-label="Caso 1 · Glabela">
+              <img class="ba-after" src="assets/caso-toxina-1-foto-2.jpg" alt="Toxina botulínica, caso 1 — glabela, antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <div class="case-item is-composite" data-label="Caso 1 · Pés de galinha">
+              <img class="ba-after" src="assets/caso-toxina-1-foto-3.jpg" alt="Toxina botulínica, caso 1 — pés de galinha, antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <div class="case-item is-composite" data-label="Caso 2 · Testa">
+              <img class="ba-after" src="assets/caso-toxina-2-foto-1.jpg" alt="Toxina botulínica, caso 2 — testa, antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <div class="case-item is-composite" data-label="Caso 2 · Glabela">
+              <img class="ba-after" src="assets/caso-toxina-2-foto-2.jpg" alt="Toxina botulínica, caso 2 — glabela, antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <div class="case-item is-composite" data-label="Caso 2 · Pés de galinha">
+              <img class="ba-after" src="assets/caso-toxina-2-foto-3.jpg" alt="Toxina botulínica, caso 2 — pés de galinha, antes e depois" loading="lazy" onerror="this.style.display='none'">
+            </div>
+            <span class="lbl-ph">foto · caso</span>
+          </div>
+          <figcaption class="meta"><div class="l">Expressão</div><div class="n">Toxina botulínica</div><div class="d">Testa, glabela e pés de galinha, preservando o movimento natural.</div><div class="case-nav"><button class="prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button><span class="count">1 / 6</span><button class="next" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 7.4 10 6l6 6-6 6-1.4-1.4L13.2 12z"/></svg></button></div></figcaption>
+        </figure>
+
+        <figure class="case" data-cases="1">
+          <div class="case-media">
+            <div class="case-item is-active">
+              <img class="ba-after" src="assets/caso-rejuvenescimento-depois.jpg" alt="Protocolo de rejuvenescimento facial — depois" loading="lazy" onerror="this.style.display='none'">
+              <img class="ba-before" src="assets/caso-rejuvenescimento-antes.jpg" alt="Protocolo de rejuvenescimento facial — antes" loading="lazy" onerror="this.closest('.case').classList.add('no-antes')">
+            </div>
+            <span class="lbl-ph">foto · caso</span>
+            <div class="ba-toggle"><button data-ba="antes">Antes</button><button data-ba="depois" class="on">Depois</button></div>
+          </div>
+          <figcaption class="meta"><div class="l">Rosto inteiro</div><div class="n">Rejuvenescimento facial</div><div class="d">Protocolo combinado, planejado para o rosto como um todo.</div></figcaption>
+        </figure>
+
+      </div>
+      <p class="compliance reveal">Imagens de pacientes reais, publicadas com autorização. Cada caso é único; os resultados variam conforme a anatomia, o objetivo e as características individuais de cada pessoa.</p>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="sec depo">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker">Depoimentos</span>
+        <h2 class="display">O que dizem meus pacientes.</h2>
+        <p class="lead">Relatos de quem passou pelo consultório. Experiências individuais — cada rosto e cada processo é único.</p>
+      </div>
+      <div class="depo-grid reveal">
+        <article class="depo-card">
+          <div class="qt">“</div>
+          <p>Me senti segura desde a avaliação. Ele explica cada passo e nunca empurra procedimento.</p>
+          <div class="who">— Paciente, M.</div>
+        </article>
+        <article class="depo-card">
+          <div class="qt">“</div>
+          <p>Procurava naturalidade e foi o que tive. Ninguém percebeu o que fiz — só notaram que eu estava bem.</p>
+          <div class="who">— Paciente, C.</div>
+        </article>
+        <article class="depo-card">
+          <div class="qt">“</div>
+          <p>O cuidado e a técnica fazem diferença. Saí entendendo o meu próprio rosto.</p>
+          <div class="who">— Paciente, R.</div>
+        </article>
+      </div>
+      <!-- AVALIAÇÕES DO GOOGLE: quando ativar o Perfil da Empresa e tiver avaliações,
+           cole aqui o código do widget (ex.: Featurable ou Elfsight) para exibi-las automaticamente. -->
+      <p class="depo-foot reveal">Em breve, as avaliações verificadas do Google também aparecerão aqui.</p>
+    </div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="sec sec--light">
+    <div class="wrap manifesto reveal">
+      <p class="q display">Naturalidade não é fazer pouco. É fazer certo.</p>
+      <p class="sub">Você não precisa de um rosto novo. Precisa do seu — descansado.</p>
+      <hr class="rule">
+    </div>
+  </section>
+
+  <!-- LOCALIZACAO -->
+  <section class="sec loc">
+    <div class="wrap loc-grid">
+      <div class="reveal">
+        <span class="kicker">Onde atendo</span>
+        <h2 class="display">Copacabana, com hora marcada.</h2>
+        <p class="lead">Atendo na Av. Nossa Senhora de Copacabana, em um espaço reservado e somente com agendamento. O endereço completo é enviado na confirmação da sua consulta.</p>
+      </div>
+      <div class="reveal">
+        <iframe class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização — Av. Nossa Senhora de Copacabana, Copacabana, Rio de Janeiro" src="https://www.google.com/maps?q=Avenida%20Nossa%20Senhora%20de%20Copacabana%2C%20788%2C%20Copacabana%2C%20Rio%20de%20Janeiro%20-%20RJ&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="sec sec--light cta-final">
+    <div class="wrap reveal">
+      <hr class="rule">
+      <h2 class="display">Vamos conversar sobre o seu rosto?</h2>
+      <p class="lead">Agende uma avaliação e vamos entender, juntos, o que faz sentido para você.</p>
+      <a class="btn btn--primary" href="https://wa.me/5521984330354?text=Ol%C3%A1%2C%20Dr.%20Douglas!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm-3.2 6.16c.16 0 .32 0 .46.01.14.01.34-.06.54.41.2.48.68 1.66.74 1.78.06.12.1.26.02.42-.08.16-.12.26-.24.4-.12.14-.25.31-.36.42-.12.12-.25.25-.11.49.14.24.62 1.02 1.33 1.66.92.82 1.69 1.07 1.93 1.19.24.12.38.1.52-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.39.66 1.63.78.24.12.39.18.45.27.06.1.06.56-.14 1.1-.19.54-1.11 1.03-1.56 1.1-.4.06-.91.09-1.46-.09-.34-.1-.77-.23-1.32-.44-2.35-.92-3.84-3.32-3.95-3.47-.11-.16-.93-1.24-.93-2.36 0-1.12.59-1.68.8-1.9.21-.22.46-.28.6-.28z"/></svg>
+        Agende pelo WhatsApp
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="sec--foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="mono">DL</div>
+        <div class="name">Dr. Douglas Lemos</div>
+        <div class="role">Biomédico Esteta · PhD UFRJ</div>
+      </div>
+      <div class="links">
+        <a href="https://instagram.com/drdouglaslemos" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.52.01-4.76.07-1.15.05-1.77.24-2.19.4-.55.22-.94.47-1.35.88-.41.41-.66.8-.88 1.35-.16.42-.35 1.04-.4 2.19-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.05 1.15.24 1.77.4 2.19.22.55.47.94.88 1.35.41.41.8.66 1.35.88.42.16 1.04.35 2.19.4 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c1.15-.05 1.77-.24 2.19-.4.55-.22.94-.47 1.35-.88.41-.41.66-.8.88-1.35.16-.42.35-1.04.4-2.19.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.05-1.15-.24-1.77-.4-2.19a3.6 3.6 0 0 0-.88-1.35 3.6 3.6 0 0 0-1.35-.88c-.42-.16-1.04-.35-2.19-.4-1.24-.06-1.61-.07-4.76-.07zm0 2.76a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zm0 8.74a3.44 3.44 0 1 1 0-6.88 3.44 3.44 0 0 1 0 6.88zm6.74-8.94a1.24 1.24 0 1 1-2.48 0 1.24 1.24 0 0 1 2.48 0z"/></svg>
+        </a>
+        <a href="https://wa.me/5521984330354?text=Ol%C3%A1%2C%20Dr.%20Douglas!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm-3.2 6.16c.16 0 .32 0 .46.01.14.01.34-.06.54.41.2.48.68 1.66.74 1.78.06.12.1.26.02.42-.08.16-.12.26-.24.4-.12.14-.25.31-.36.42-.12.12-.25.25-.11.49.14.24.62 1.02 1.33 1.66.92.82 1.69 1.07 1.93 1.19.24.12.38.1.52-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.39.66 1.63.78.24.12.39.18.45.27.06.1.06.56-.14 1.1-.19.54-1.11 1.03-1.56 1.1-.4.06-.91.09-1.46-.09-.34-.1-.77-.23-1.32-.44-2.35-.92-3.84-3.32-3.95-3.47-.11-.16-.93-1.24-.93-2.36 0-1.12.59-1.68.8-1.9.21-.22.46-.28.6-.28z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="base">
+      <span>Biomédico Esteta · Copacabana, Rio de Janeiro</span>
+      <span>© 2026 Dr. Douglas Lemos</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5521984330354?text=Ol%C3%A1%2C%20Dr.%20Douglas!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm-3.2 6.16c.16 0 .32 0 .46.01.14.01.34-.06.54.41.2.48.68 1.66.74 1.78.06.12.1.26.02.42-.08.16-.12.26-.24.4-.12.14-.25.31-.36.42-.12.12-.25.25-.11.49.14.24.62 1.02 1.33 1.66.92.82 1.69 1.07 1.93 1.19.24.12.38.1.52-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.39.66 1.63.78.24.12.39.18.45.27.06.1.06.56-.14 1.1-.19.54-1.11 1.03-1.56 1.1-.4.06-.91.09-1.46-.09-.34-.1-.77-.23-1.32-.44-2.35-.92-3.84-3.32-3.95-3.47-.11-.16-.93-1.24-.93-2.36 0-1.12.59-1.68.8-1.9.21-.22.46-.28.6-.28z"/></svg>
+  <span>Agendar</span>
+</a>
+
+<script>
+  var nav=document.getElementById('nav');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>40){nav.classList.add('scrolled')}else{nav.classList.remove('scrolled')}
+  },{passive:true});
+
+  var pb=document.getElementById('playBtn');
+  var vid=document.getElementById('apresentacao');
+  if(pb&&vid){
+    pb.addEventListener('click',function(){
+      vid.setAttribute('controls','controls');
+      var p=vid.play();
+      if(p&&p.then){p.then(function(){pb.style.display='none'}).catch(function(){pb.style.display='none'})}
+      else{pb.style.display='none'}
+    });
+  }
+
+  document.querySelectorAll('.ba-toggle button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var fig=btn.closest('.case');
+      fig.classList.toggle('show-antes', btn.dataset.ba==='antes');
+      fig.querySelectorAll('.ba-toggle button').forEach(function(x){x.classList.toggle('on', x===btn)});
+    });
+  });
+
+  document.querySelectorAll('.case').forEach(function(fig){
+    var items=fig.querySelectorAll('.case-item');
+    if(!items.length)return;
+    var nav=fig.querySelector('.case-nav');
+    var tg=fig.querySelector('.ba-toggle');
+    var lbl=fig.querySelector('.meta .l');
+    var lblDefault=lbl?lbl.textContent:'';
+    var idx=0, cnt=nav?nav.querySelector('.count'):null;
+    function show(n){
+      idx=(n+items.length)%items.length;
+      var it=items[idx];
+      items.forEach(function(x,i){x.classList.toggle('is-active',i===idx)});
+      if(cnt)cnt.textContent=(idx+1)+' / '+items.length;
+      if(lbl)lbl.textContent=it.dataset.label||lblDefault;
+      if(tg){
+        var comp=it.classList.contains('is-composite');
+        tg.style.display=comp?'none':'';
+        if(comp){
+          fig.classList.remove('show-antes');
+          tg.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.dataset.ba==='depois')});
+        }
+      }
+    }
+    if(nav&&items.length>1){
+      nav.querySelector('.prev').addEventListener('click',function(){show(idx-1)});
+      nav.querySelector('.next').addEventListener('click',function(){show(idx+1)});
+    }
+    show(0);
+  });
+
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+    },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+</script>
+
+</body>
+</html>
